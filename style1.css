@@ -1,0 +1,111 @@
+.card{
+    width:280px;
+    border:3px solid black;
+    border-radius: 5%;
+    margin:auto;
+    padding:10px;
+    margin-top:200px;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+}
+.logo{
+    width: 50px;
+    height: 50px;
+}
+
+.photo{
+width:100px;
+height:120px;
+object-fit:cover;
+align-items: center;
+    justify-content: center;
+
+}
+
+
+
+#error{
+
+color:red;
+
+}
+.form{
+     background: #0db59e;
+    font-family: Arial;
+    display: flex;
+    width:auto;
+    height:auto;
+    border: 5px solid black;
+    margin: 20px;
+    padding: 20px;
+    align-items: center;
+    justify-self: center;
+}
+.h2{
+   text-align: center;
+}
+input{
+
+    padding:10px;
+    margin:5px;
+    width:250px;
+
+}
+button{
+
+    padding:10px 20px;
+    margin:5px;
+    background-color: blue;
+    color: white;
+
+}
+button:hover{
+    background-color: darkblue;
+}
+
+.card.top{
+    background-color: blue;
+
+}
+#img{
+    align-items: center;
+}
+.card.top{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.card.top.logo{
+    width: 60px;
+}
+.card.top.title p{
+    margin: 0;
+}
+#card{
+    display: none;
+}
+#sname{
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    text-transform: capitalize;
+}
+.sing{
+    text-align: right;
+    padding: 0 0;
+    margin-top: 0;
+}
+.p-sing{
+    width: 100px;
+}

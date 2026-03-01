@@ -1,0 +1,39 @@
+body{
+
+    background: #f0f0f0;
+    font-family: Arial;
+    
+    width:300px;
+    height:auto;
+    border: 5px solid black;
+    margin: 20px;
+    padding: 20px;
+    align-items: center;
+    justify-self: center;
+    
+
+
+}
+.login{
+    margin-top:150px;
+}
+
+
+input{
+
+    padding:10px;
+    margin:5px;
+    width:250px;
+
+}
+button{
+
+    padding:10px 20px;
+    margin:5px;
+    background-color: blue;
+    color: white;
+
+}
+button:hover{
+    background-color: darkblue;
+}
